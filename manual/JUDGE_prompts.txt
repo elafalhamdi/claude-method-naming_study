@@ -1,0 +1,877 @@
+===== JUDGE PROMPT 1 (M01) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private static NumberFormatException <MASK>(final String str, final ArithmeticException cause) {
+        final NumberFormatException nfe = new NumberFormatException("The fraction could not be parsed from '" + str + "': " + cause.getMessage());
+        nfe.initCause(cause);
+        return nfe;
+    }
+```
+
+Candidate names:
+A: createParseException
+B: toNumberFormatException
+C: newNumberFormatException
+D: createNumberFormatException
+
+
+===== JUDGE PROMPT 2 (M02) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+static void <MASK>(int[] state, int a, int b, int c, int d) {
+        state[a] += state[b];
+        state[d] = Integer.rotateLeft(state[d] ^ state[a], 16);
+        state[c] += state[d];
+        state[b] = Integer.rotateLeft(state[b] ^ state[c], 12);
+        state[a] += state[b];
+        state[d] = Integer.rotateLeft(state[d] ^ state[a], 8);
+        state[c] += state[d];
+        state[b] = Integer.rotateLeft(state[b] ^ state[c], 7);
+    }
+```
+
+Candidate names:
+A: quarterRound
+
+
+===== JUDGE PROMPT 3 (M03) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(func: Callable[_P, Iterator[_T]]) -> Callable[_P, _GeneratorContextManager[_T]]:
+    @wraps(func)
+    def helper(*args: _P.args, **kwargs: _P.kwargs) -> _GeneratorContextManager[_T]:
+        return _GeneratorContextManager(func(*args, **kwargs))
+    return helper
+```
+
+Candidate names:
+A: contextmanager
+
+
+===== JUDGE PROMPT 4 (M04) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    term_payment: float, number_of_payments: int, term_interest_rate: float
+) -> float:
+    annuity_factor = (
+        ((1 + term_interest_rate) ** number_of_payments) - 1
+    ) / term_interest_rate
+    future_value = term_payment * annuity_factor
+    return future_value
+```
+
+Candidate names:
+A: calculate_annuity_future_value
+B: future_value_of_annuity
+C: ordinary_annuity_future_value
+D: future_value_of_ordinary_annuity
+
+
+===== JUDGE PROMPT 5 (M05) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(schema: CoreSchema) -> core_schema.SerSchema:
+    if schema['type'] == 'function-plain' or schema['type'] == 'function-wrap':
+        if (ser_schema := schema.get('serialization')) is not None:
+            return ser_schema
+        if schema['type'] == 'function-plain':
+            return core_schema.any_schema()
+        return <MASK>(schema['schema'])
+    return schema
+```
+
+Candidate names:
+A: as_ser_schema
+B: get_serialization_schema
+C: unwrap_function_serialization_schema
+
+
+===== JUDGE PROMPT 6 (M06) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    centroids: list[list[float]], bandwidth: float
+) -> list[list[float]]:
+    merged: list[list[float]] = []
+    for centroid in centroids:
+        if all(
+            euclidean_distance(centroid, existing) >= bandwidth for existing in merged
+        ):
+            merged.append(centroid)
+    return merged
+```
+
+Candidate names:
+A: merge_centroids
+B: merge_close_centroids
+
+
+===== JUDGE PROMPT 7 (M07) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>() -> tuple[list[str], list[str]]:
+    texts = [
+        "buy cheap meds now",
+        "cheap meds available online",
+        "win cash prizes now",
+        "project meeting schedule attached",
+        "let us discuss the project timeline",
+        "team meeting moved to monday",
+    ]
+    labels = ["spam", "spam", "spam", "ham", "ham", "ham"]
+    return texts, labels
+```
+
+Candidate names:
+A: build_toy_dataset
+B: sample_spam_dataset
+C: load_sample_spam_dataset
+D: get_sample_spam_dataset
+
+
+===== JUDGE PROMPT 8 (M08) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private static void <MASK>(final Object element, final String name) {
+        if (isNaN(element)) {
+            throw new IllegalArgumentException(name + " must not be NaN");
+        }
+    }
+```
+
+Candidate names:
+A: requireNotNaN
+B: checkNotNaN
+
+
+===== JUDGE PROMPT 9 (M09) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+public static ComplementaryFilter <MASK>(double timeConstant, double samplingInterval) {
+        requirePositive(timeConstant, "time constant");
+        requirePositive(samplingInterval, "sampling interval");
+        return new ComplementaryFilter(timeConstant / (timeConstant + samplingInterval));
+    }
+```
+
+Candidate names:
+A: ofTimeConstant
+B: fromTimeConstant
+C: createFromTimeConstant
+
+
+===== JUDGE PROMPT 10 (M10) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+void <MASK>(final boolean padded, final Context context) {
+        validateCanonicalPadding(padded, context);
+        if (context.strictSeparatorPos != 0 || context.currentLinePos != 0) {
+            throw new IllegalArgumentException("Strict decoding: Missing or incomplete final line separator.");
+        }
+    }
+```
+
+Candidate names:
+A: validateFinalPaddingAndSeparator
+B: validateCanonicalEnd
+C: validateStrictDecodingEnd
+D: validateStrictEnd
+
+
+===== JUDGE PROMPT 11 (M11) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private static Object <MASK>(final Method method, final Object filter, final Object[] args) throws Throwable {
+        try {
+            return method.invoke(filter, args);
+        } catch (final InvocationTargetException e) {
+            throw e.getCause();
+        }
+    }
+```
+
+Candidate names:
+A: invokeFilterMethod
+B: invokeFilter
+C: invokeUnwrappingException
+
+
+===== JUDGE PROMPT 12 (M12) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    cities: dict[int, list[int]],
+    chromosomes: list[list[int]],
+    best_path: list[int],
+    best_distance: float,
+) -> tuple[list[float], list[int], float]:
+    fitness_matrix = []
+    new_best_path = best_path
+    new_best_distance = best_distance
+    for chromosome in chromosomes:
+        total_distance = 0.0
+        for i in range(len(chromosome) - 1):
+            total_distance += distance(cities[chromosome[i]], cities[chromosome[i + 1]])
+        fitness_matrix.append(1 / total_distance)
+        if total_distance < new_best_distance:
+            new_best_path = chromosome
+            new_best_distance = total_distance
+    return fitness_matrix, new_best_path, new_best_distance
+```
+
+Candidate names:
+A: evaluate_population_fitness
+B: calculate_fitness
+C: fitness
+
+
+===== JUDGE PROMPT 13 (M13) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    name: str,
+    schema: CoreSchema,
+    *,
+    validation_alias: str | list[str | int] | list[list[str | int]] | None = None,
+    metadata: dict[str, Any] | None = None,
+) -> NamedTupleField:
+    return _dict_not_none(
+        type='named-tuple-field',
+        name=name,
+        schema=schema,
+        validation_alias=validation_alias,
+        metadata=metadata,
+    )
+```
+
+Candidate names:
+A: named_tuple_field
+
+
+===== JUDGE PROMPT 14 (M14) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private static int <MASK>(@Nullable Node<?, ?> bucketHead) {
+    int length = 0;
+    for (Node<?, ?> node = bucketHead; node != null; node = node.nextInVToKBucket) {
+      length++;
+    }
+    return length;
+  }
+```
+
+Candidate names:
+A: bucketLengthVToK
+B: countBucketNodes
+C: bucketLength
+
+
+===== JUDGE PROMPT 15 (M15) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private boolean <MASK>(final Object value) {
+            if (visited == null) {
+                return false;
+            }
+            removeCollected();
+            return visited.<MASK>(new VisitedReference(value, null));
+        }
+```
+
+Candidate names:
+A: isVisited
+B: contains
+
+
+===== JUDGE PROMPT 16 (M16) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    y_true: np.ndarray, y_pred: np.ndarray, epsilon: float = 1e-15
+) -> float:
+    if len(y_true) != len(y_pred):
+        raise ValueError("Input arrays must have the same length.")
+    denominator = (np.abs(y_true) + np.abs(y_pred)) / 2.0
+    denominator = np.where(denominator == 0, epsilon, denominator)
+    smape_loss = np.abs(y_true - y_pred) / denominator
+    return np.mean(smape_loss)
+```
+
+Candidate names:
+A: calculate_smape
+B: symmetric_mean_absolute_percentage_error
+
+
+===== JUDGE PROMPT 17 (M17) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(self, schema: core_schema.DecimalSchema) -> str:
+    max_digits = schema.get('max_digits')
+    decimal_places = schema.get('decimal_places')
+    allow_inf_nan = schema.get('allow_inf_nan')
+    if allow_inf_nan is None:
+        allow_inf_nan = self._config.config_dict.get('allow_inf_nan', False)
+    if self.mode == 'validation':
+        return _decimal_validation_pattern(max_digits, decimal_places, allow_inf_nan)
+    else:
+        return _decimal_serialization_pattern(max_digits, decimal_places, allow_inf_nan)
+```
+
+Candidate names:
+A: decimal_schema
+B: build_decimal_pattern
+
+
+===== JUDGE PROMPT 18 (M18) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(type_: Any, origin: Any | _NOT_PROVIDED = _NOT_PROVIDED) -> str:
+    BaseModel_ = import_cached_base_model()
+    if lenient_issubclass(type_, BaseModel_):
+        return model_type_ref(type_)
+    origin = get_origin(type_) if origin is _NOT_PROVIDED else origin
+    tp: Any = origin if origin is not None else type_
+    module_name = getattr(tp, '__module__', None)
+    if module_name is None:
+        module_name = '<No __module__>'
+    try:
+        qualname = getattr(tp, '__qualname__', f'<No __qualname__: {tp}>')
+    except Exception:
+        qualname = getattr(tp, '__qualname__', '<No __qualname__>')
+    return f'{module_name}.{qualname}:{id(tp)}{_args_ref(get_args(type_))}'
+```
+
+Candidate names:
+A: get_type_ref
+B: any_type_ref
+
+
+===== JUDGE PROMPT 19 (M19) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(number: int) -> int:
+    if number < 0:
+        raise ValueError("number must not be negative")
+    p = 0
+    while number:
+        p ^= 1
+        number &= number - 1
+    return p
+```
+
+Candidate names:
+A: parity_of_set_bits
+B: get_parity
+C: compute_bit_parity
+D: parity
+
+
+===== JUDGE PROMPT 20 (M20) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+public static Date <MASK>(String dateStr) throws ParseException {
+    ParsePosition pos = new ParsePosition(0);
+    Date date = ISO8601Utils.parse(dateStr, pos);
+    int parseEnd = pos.getIndex();
+    if (parseEnd != dateStr.length()) {
+      throw new ParseException("Failed to fully parse date [" + dateStr + "]", parseEnd);
+    }
+    return date;
+  }
+```
+
+Candidate names:
+A: parseFully
+B: parseIso8601Date
+
+
+===== JUDGE PROMPT 21 (M21) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+public static ExponentialMovingAverage <MASK>(double span) {
+        if (!(span >= 1.0) || !Double.isFinite(span)) {
+            throw new IllegalArgumentException("The span must be finite and at least 1, but was " + span);
+        }
+        return ofAlpha(2.0 / (span + 1.0));
+    }
+```
+
+Candidate names:
+A: ofSpan
+
+
+===== JUDGE PROMPT 22 (M22) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+public Builder <MASK>(final int maxDepth) {
+            if (maxDepth < 0) {
+                throw new IllegalArgumentException("maxDepth must not be negative");
+            }
+            this.maxDepth = maxDepth;
+            return asThis();
+        }
+```
+
+Candidate names:
+A: setMaxDepth
+B: maxDepth
+
+
+===== JUDGE PROMPT 23 (M23) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(paths: Iterable[Path]) -> Iterator[Path]:
+    for path in paths:
+        if path.is_dir():
+            yield from sorted(
+                candidate
+                for candidate in path.rglob("*.py")
+                if not any(part.startswith(".") for part in candidate.parent.parts)
+            )
+        elif path.suffix == ".py" and not any(
+            part.startswith(".") for part in path.parent.parts
+        ):
+            yield path
+```
+
+Candidate names:
+A: iter_python_files
+
+
+===== JUDGE PROMPT 24 (M24) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    eccentricities: list[tuple[int, float]],
+) -> tuple[int, float]:
+    return max(
+        eccentricities,
+        key=lambda node_eccentricity: (
+            node_eccentricity[1],
+            -node_eccentricity[0],
+        ),
+        default=(-1, float("inf")),
+    )
+```
+
+Candidate names:
+A: get_max_eccentricity_node
+B: find_peripheral_node
+C: select_max_eccentricity_node
+D: find_max_eccentricity_node
+
+
+===== JUDGE PROMPT 25 (M25) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(num: int) -> int:
+    ans = 0
+    if num < 0:
+        return -1
+    if num == 0:
+        return 1
+    while num > 0:
+        if num % 10 == 0:
+            ans += 1
+        else:
+            break
+        num //= 10
+    return ans
+```
+
+Candidate names:
+A: trailing_zeroes
+B: count_trailing_zeros
+
+
+===== JUDGE PROMPT 26 (M26) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private Iterator<Object> <MASK>() {
+        final Iterator<Object> iterator = orderedKeys.iterator();
+        return new Iterator<Object>() {
+            private Object last;
+            @Override
+            public boolean hasNext() {
+                return iterator.hasNext();
+            }
+            @Override
+            public Object next() {
+                last = iterator.next();
+                return last;
+            }
+            @Override
+            public void remove() {
+                synchronized (OrderedProperties.this) {
+                    iterator.remove();
+                    OrderedProperties.super.remove(last);
+                }
+            }
+        };
+    }
+```
+
+Candidate names:
+A: keyIterator
+B: orderedKeysIterator
+C: createOrderedKeyIterator
+
+
+===== JUDGE PROMPT 27 (M27) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Python method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```python
+def <MASK>(
+    node: int,
+    color: int,
+    graph: list[list[int]],
+    num_vertices: int,
+    col: list[int],
+) -> bool:
+    return all(
+        not (graph[node][k] == 1 and col[k] == color) for k in range(num_vertices)
+    )
+```
+
+Candidate names:
+A: is_safe
+B: is_color_valid
+C: is_color_safe
+
+
+===== JUDGE PROMPT 28 (M28) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+public double <MASK>() {
+        if (!started) {
+            throw new IllegalStateException("The checker has not seen any timestamp yet");
+        }
+        return <MASK>;
+    }
+```
+
+Candidate names:
+A: getLastTimestamp
+B: getMaxTimestamp
+C: lastTimestamp
+
+
+===== JUDGE PROMPT 29 (M29) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private static void <MASK>(double[] series, String name) {
+        if (series.length == 0) {
+            throw new IllegalArgumentException("The " + name + " series must not be empty");
+        }
+        for (double value : series) {
+            if (!Double.isFinite(value)) {
+                throw new IllegalArgumentException("Samples must be finite, but the " + name + " series held " + value);
+            }
+        }
+    }
+```
+
+Candidate names:
+A: validateSeries
+B: requireSeries
+
+
+===== JUDGE PROMPT 30 (M30) =====
+
+You are an experienced software engineer reviewing method names.
+Below is a Java method whose real name was hidden, followed by candidate names.
+Rate EACH candidate name from 1 (very poor) to 5 (excellent) on three criteria:
+- clarity: the name is easy to read and understand;
+- purpose: the name expresses what the method is for;
+- accuracy: the name is functionally correct, consistent with what the code really does.
+Judge every name independently. Return ONLY JSON of the form
+{"ratings": {"A": {"clarity": 1-5, "purpose": 1-5, "accuracy": 1-5}, ...}}
+
+```java
+private static void <MASK>(double[] means, double[] weights, int from, int to) {
+        int low = from;
+        int high = to;
+        while (low < high) {
+            if (high - low < INSERTION_SORT_THRESHOLD) {
+                insertionSort(means, weights, low, high);
+                return;
+            }
+            int pivotIndex = partition(means, weights, low, high);
+            if (pivotIndex - low < high - pivotIndex) {
+                <MASK>(means, weights, low, pivotIndex - 1);
+                low = pivotIndex + 1;
+            } else {
+                <MASK>(means, weights, pivotIndex + 1, high);
+                high = pivotIndex - 1;
+            }
+        }
+    }
+```
+
+Candidate names:
+A: quickSort
+B: sortByMean
+C: quickSortMeansAndWeights
+
+

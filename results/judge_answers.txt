@@ -1,0 +1,90 @@
+JUDGE PROMPT 1
+{"ratings": {"A": {"clarity": 4, "purpose": 4, "accuracy": 3}, "B": {"clarity": 4, "purpose": 4, "accuracy": 4}, "C": {"clarity": 4, "purpose": 3, "accuracy": 5}, "D": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 2
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 3
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 4
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 5, "purpose": 4, "accuracy": 5}, "C": {"clarity": 5, "purpose": 5, "accuracy": 4}, "D": {"clarity": 5, "purpose": 5, "accuracy": 4}}}
+
+JUDGE PROMPT 5
+{"ratings": {"A": {"clarity": 3, "purpose": 3, "accuracy": 3}, "B": {"clarity": 5, "purpose": 5, "accuracy": 4}, "C": {"clarity": 4, "purpose": 4, "accuracy": 5}}}
+
+JUDGE PROMPT 6
+{"ratings": {"A": {"clarity": 5, "purpose": 4, "accuracy": 3}, "B": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 7
+{"ratings": {"A": {"clarity": 5, "purpose": 4, "accuracy": 4}, "B": {"clarity": 4, "purpose": 4, "accuracy": 4}, "C": {"clarity": 5, "purpose": 4, "accuracy": 3}, "D": {"clarity": 5, "purpose": 4, "accuracy": 4}}}
+
+JUDGE PROMPT 8
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 9
+{"ratings": {"A": {"clarity": 4, "purpose": 3, "accuracy": 3}, "B": {"clarity": 4, "purpose": 4, "accuracy": 4}, "C": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 10
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 4}, "B": {"clarity": 4, "purpose": 3, "accuracy": 3}, "C": {"clarity": 5, "purpose": 5, "accuracy": 5}, "D": {"clarity": 4, "purpose": 4, "accuracy": 4}}}
+
+JUDGE PROMPT 11
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 4, "purpose": 4, "accuracy": 4}, "C": {"clarity": 4, "purpose": 3, "accuracy": 3}}}
+
+JUDGE PROMPT 12
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 5, "purpose": 4, "accuracy": 4}, "C": {"clarity": 3, "purpose": 2, "accuracy": 2}}}
+
+JUDGE PROMPT 19
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 5, "purpose": 3, "accuracy": 4}, "C": {"clarity": 5, "purpose": 5, "accuracy": 5}, "D": {"clarity": 4, "purpose": 3, "accuracy": 4}}}
+
+JUDGE PROMPT 20
+{"ratings": {"A": {"clarity": 4, "purpose": 4, "accuracy": 4}, "B": {"clarity": 5, "purpose": 5, "accuracy": 4}}}
+
+JUDGE PROMPT 21
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 22
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 4, "purpose": 3, "accuracy": 3}}}
+
+JUDGE PROMPT 23
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 24
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 4, "purpose": 4, "accuracy": 4}, "C": {"clarity": 5, "purpose": 5, "accuracy": 5}, "D": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 25
+{"ratings": {"A": {"clarity": 5, "purpose": 4, "accuracy": 4}, "B": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 13
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 14
+{"ratings": {"A": {"clarity": 4, "purpose": 5, "accuracy": 5}, "B": {"clarity": 5, "purpose": 4, "accuracy": 4}, "C": {"clarity": 5, "purpose": 4, "accuracy": 3}}}
+
+JUDGE PROMPT 15
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 4}, "B": {"clarity": 3, "purpose": 2, "accuracy": 3}}}
+
+JUDGE PROMPT 16
+{"ratings": {"A": {"clarity": 4, "purpose": 4, "accuracy": 4}, "B": {"clarity": 4, "purpose": 5, "accuracy": 5}}}
+
+JUDGE PROMPT 17
+{"ratings": {"A": {"clarity": 4, "purpose": 2, "accuracy": 2}, "B": {"clarity": 4, "purpose": 3, "accuracy": 3}}}
+
+JUDGE PROMPT 18
+{"ratings": {"A": {"clarity": 5, "purpose": 4, "accuracy": 4}, "B": {"clarity": 3, "purpose": 3, "accuracy": 4}}}
+
+JUDGE PROMPT 26
+{"ratings": {"A": {"clarity": 4, "purpose": 4, "accuracy": 4}, "B": {"clarity": 5, "purpose": 5, "accuracy": 5}, "C": {"clarity": 4, "purpose": 4, "accuracy": 3}}}
+
+JUDGE PROMPT 27
+{"ratings": {"A": {"clarity": 4, "purpose": 4, "accuracy": 4}, "B": {"clarity": 4, "purpose": 4, "accuracy": 3}, "C": {"clarity": 4, "purpose": 4, "accuracy": 4}}}
+
+JUDGE PROMPT 28
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 5, "purpose": 4, "accuracy": 2}, "C": {"clarity": 4, "purpose": 3, "accuracy": 4}}}
+
+JUDGE PROMPT 29
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 5}, "B": {"clarity": 4, "purpose": 3, "accuracy": 3}}}
+
+JUDGE PROMPT 30
+{"ratings": {"A": {"clarity": 5, "purpose": 5, "accuracy": 4}, "B": {"clarity": 4, "purpose": 3, "accuracy": 2}, "C": {"clarity": 4, "purpose": 5, "accuracy": 5}}}
+

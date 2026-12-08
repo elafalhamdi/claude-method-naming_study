@@ -1,0 +1,1 @@
+Judge prompt 17 (M17): ChatGPT added an unrequested caveat guessing which candidate was the original ('decimal_schema is the likely original'). Ratings kept; blindness of the judge is not guaranteed.

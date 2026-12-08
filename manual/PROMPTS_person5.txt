@@ -1,0 +1,771 @@
+===== PROMPT 73 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(num: int) -> int:
+    ans = 0
+    if num < 0:
+        return -1
+    if num == 0:
+        return 1
+    while num > 0:
+        if num % 10 == 0:
+            ans += 1
+        else:
+            break
+        num //= 10
+    return ans
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 74 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```python
+def <MASK>() -> Path:
+    script_path = Path(__file__).resolve()
+    if root := git_root():
+        try:
+            return script_path.relative_to(root.resolve())
+        except ValueError:
+            pass
+    return script_path
+```
+Name: script_display_path
+
+Example 2:
+```python
+def <MASK>(current: list[int]) -> list[int]:
+    next_gen = []
+    for i in range(len(current)):
+        left = current[i - 1] if i > 0 else 0
+        center = current[i]
+        right = current[i + 1] if i < len(current) - 1 else 0
+        pattern = (left << 2) | (center << 1) | right
+        next_gen.append((30 >> pattern) & 1)
+    return next_gen
+```
+Name: rule_30_step
+
+Example 3:
+```python
+def <MASK>(
+    permeability: float = VACUUM_PERMEABILITY,
+    permittivity: float = VACUUM_PERMITTIVITY,
+) -> float:
+    if permeability <= 0:
+        raise ValueError("Permeability must be positive")
+    if permittivity <= 0:
+        raise ValueError("Permittivity must be positive")
+    return math.sqrt(permeability / permittivity)
+```
+Name: electromagnetic_wave_impedance
+
+Now the method to name:
+```python
+def <MASK>(num: int) -> int:
+    ans = 0
+    if num < 0:
+        return -1
+    if num == 0:
+        return 1
+    while num > 0:
+        if num % 10 == 0:
+            ans += 1
+        else:
+            break
+        num //= 10
+    return ans
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 75 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(num: int) -> int:
+    ans = 0
+    if num < 0:
+        return -1
+    if num == 0:
+        return 1
+    while num > 0:
+        if num % 10 == 0:
+            ans += 1
+        else:
+            break
+        num //= 10
+    return ans
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one snake_case method name built from the action and the target>
+
+
+===== PROMPT 76 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private Iterator<Object> <MASK>() {
+        final Iterator<Object> iterator = orderedKeys.iterator();
+        return new Iterator<Object>() {
+            private Object last;
+            @Override
+            public boolean hasNext() {
+                return iterator.hasNext();
+            }
+            @Override
+            public Object next() {
+                last = iterator.next();
+                return last;
+            }
+            @Override
+            public void remove() {
+                synchronized (OrderedProperties.this) {
+                    iterator.remove();
+                    OrderedProperties.super.remove(last);
+                }
+            }
+        };
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 77 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+private Iterator<Object> <MASK>() {
+        final Iterator<Object> iterator = orderedKeys.iterator();
+        return new Iterator<Object>() {
+            private Object last;
+            @Override
+            public boolean hasNext() {
+                return iterator.hasNext();
+            }
+            @Override
+            public Object next() {
+                last = iterator.next();
+                return last;
+            }
+            @Override
+            public void remove() {
+                synchronized (OrderedProperties.this) {
+                    iterator.remove();
+                    OrderedProperties.super.remove(last);
+                }
+            }
+        };
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 78 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private Iterator<Object> <MASK>() {
+        final Iterator<Object> iterator = orderedKeys.iterator();
+        return new Iterator<Object>() {
+            private Object last;
+            @Override
+            public boolean hasNext() {
+                return iterator.hasNext();
+            }
+            @Override
+            public Object next() {
+                last = iterator.next();
+                return last;
+            }
+            @Override
+            public void remove() {
+                synchronized (OrderedProperties.this) {
+                    iterator.remove();
+                    OrderedProperties.super.remove(last);
+                }
+            }
+        };
+    }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+
+===== PROMPT 79 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(
+    node: int,
+    color: int,
+    graph: list[list[int]],
+    num_vertices: int,
+    col: list[int],
+) -> bool:
+    return all(
+        not (graph[node][k] == 1 and col[k] == color) for k in range(num_vertices)
+    )
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 80 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```python
+def <MASK>() -> Path:
+    script_path = Path(__file__).resolve()
+    if root := git_root():
+        try:
+            return script_path.relative_to(root.resolve())
+        except ValueError:
+            pass
+    return script_path
+```
+Name: script_display_path
+
+Example 2:
+```python
+def <MASK>(current: list[int]) -> list[int]:
+    next_gen = []
+    for i in range(len(current)):
+        left = current[i - 1] if i > 0 else 0
+        center = current[i]
+        right = current[i + 1] if i < len(current) - 1 else 0
+        pattern = (left << 2) | (center << 1) | right
+        next_gen.append((30 >> pattern) & 1)
+    return next_gen
+```
+Name: rule_30_step
+
+Example 3:
+```python
+def <MASK>(
+    permeability: float = VACUUM_PERMEABILITY,
+    permittivity: float = VACUUM_PERMITTIVITY,
+) -> float:
+    if permeability <= 0:
+        raise ValueError("Permeability must be positive")
+    if permittivity <= 0:
+        raise ValueError("Permittivity must be positive")
+    return math.sqrt(permeability / permittivity)
+```
+Name: electromagnetic_wave_impedance
+
+Now the method to name:
+```python
+def <MASK>(
+    node: int,
+    color: int,
+    graph: list[list[int]],
+    num_vertices: int,
+    col: list[int],
+) -> bool:
+    return all(
+        not (graph[node][k] == 1 and col[k] == color) for k in range(num_vertices)
+    )
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 81 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(
+    node: int,
+    color: int,
+    graph: list[list[int]],
+    num_vertices: int,
+    col: list[int],
+) -> bool:
+    return all(
+        not (graph[node][k] == 1 and col[k] == color) for k in range(num_vertices)
+    )
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one snake_case method name built from the action and the target>
+
+
+===== PROMPT 82 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public double <MASK>() {
+        if (!started) {
+            throw new IllegalStateException("The checker has not seen any timestamp yet");
+        }
+        return <MASK>;
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 83 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+public double <MASK>() {
+        if (!started) {
+            throw new IllegalStateException("The checker has not seen any timestamp yet");
+        }
+        return <MASK>;
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 84 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public double <MASK>() {
+        if (!started) {
+            throw new IllegalStateException("The checker has not seen any timestamp yet");
+        }
+        return <MASK>;
+    }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+
+===== PROMPT 85 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private static void <MASK>(double[] series, String name) {
+        if (series.length == 0) {
+            throw new IllegalArgumentException("The " + name + " series must not be empty");
+        }
+        for (double value : series) {
+            if (!Double.isFinite(value)) {
+                throw new IllegalArgumentException("Samples must be finite, but the " + name + " series held " + value);
+            }
+        }
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 86 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+private static void <MASK>(double[] series, String name) {
+        if (series.length == 0) {
+            throw new IllegalArgumentException("The " + name + " series must not be empty");
+        }
+        for (double value : series) {
+            if (!Double.isFinite(value)) {
+                throw new IllegalArgumentException("Samples must be finite, but the " + name + " series held " + value);
+            }
+        }
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 87 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private static void <MASK>(double[] series, String name) {
+        if (series.length == 0) {
+            throw new IllegalArgumentException("The " + name + " series must not be empty");
+        }
+        for (double value : series) {
+            if (!Double.isFinite(value)) {
+                throw new IllegalArgumentException("Samples must be finite, but the " + name + " series held " + value);
+            }
+        }
+    }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+
+===== PROMPT 88 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private static void <MASK>(double[] means, double[] weights, int from, int to) {
+        int low = from;
+        int high = to;
+        while (low < high) {
+            if (high - low < INSERTION_SORT_THRESHOLD) {
+                insertionSort(means, weights, low, high);
+                return;
+            }
+            int pivotIndex = partition(means, weights, low, high);
+            if (pivotIndex - low < high - pivotIndex) {
+                <MASK>(means, weights, low, pivotIndex - 1);
+                low = pivotIndex + 1;
+            } else {
+                <MASK>(means, weights, pivotIndex + 1, high);
+                high = pivotIndex - 1;
+            }
+        }
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 89 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+private static void <MASK>(double[] means, double[] weights, int from, int to) {
+        int low = from;
+        int high = to;
+        while (low < high) {
+            if (high - low < INSERTION_SORT_THRESHOLD) {
+                insertionSort(means, weights, low, high);
+                return;
+            }
+            int pivotIndex = partition(means, weights, low, high);
+            if (pivotIndex - low < high - pivotIndex) {
+                <MASK>(means, weights, low, pivotIndex - 1);
+                low = pivotIndex + 1;
+            } else {
+                <MASK>(means, weights, pivotIndex + 1, high);
+                high = pivotIndex - 1;
+            }
+        }
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 90 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private static void <MASK>(double[] means, double[] weights, int from, int to) {
+        int low = from;
+        int high = to;
+        while (low < high) {
+            if (high - low < INSERTION_SORT_THRESHOLD) {
+                insertionSort(means, weights, low, high);
+                return;
+            }
+            int pivotIndex = partition(means, weights, low, high);
+            if (pivotIndex - low < high - pivotIndex) {
+                <MASK>(means, weights, low, pivotIndex - 1);
+                low = pivotIndex + 1;
+            } else {
+                <MASK>(means, weights, pivotIndex + 1, high);
+                high = pivotIndex - 1;
+            }
+        }
+    }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+

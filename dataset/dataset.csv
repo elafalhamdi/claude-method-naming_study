@@ -1,0 +1,292 @@
+id,language,repository,licence,commit,file,lines,permalink,first_committed,enclosing_class,original_name,n_lines,masked_code
+M01,java,https://github.com/apache/commons-lang,Apache-2.0,102eeb6425493777fedd5a7176c8369f82885bf8,src/main/java/org/apache/commons/lang3/math/Fraction.java,458-462,https://github.com/apache/commons-lang/blob/102eeb6425493777fedd5a7176c8369f82885bf8/src/main/java/org/apache/commons/lang3/math/Fraction.java#L458-L462,2026-09-05,Fraction,toNumberFormatException,5,"private static NumberFormatException <MASK>(final String str, final ArithmeticException cause) {
+        final NumberFormatException nfe = new NumberFormatException(""The fraction could not be parsed from '"" + str + ""': "" + cause.getMessage());
+        nfe.initCause(cause);
+        return nfe;
+    }"
+M02,java,https://github.com/TheAlgorithms/Java,MIT,21a233557dc502dc624028720b060ab9fc3ec8ee,src/main/java/com/thealgorithms/ciphers/ChaCha20.java,122-131,https://github.com/TheAlgorithms/Java/blob/21a233557dc502dc624028720b060ab9fc3ec8ee/src/main/java/com/thealgorithms/ciphers/ChaCha20.java#L122-L131,2026-11-13,ChaCha20,quarterRound,10,"static void <MASK>(int[] state, int a, int b, int c, int d) {
+        state[a] += state[b];
+        state[d] = Integer.rotateLeft(state[d] ^ state[a], 16);
+        state[c] += state[d];
+        state[b] = Integer.rotateLeft(state[b] ^ state[c], 12);
+        state[a] += state[b];
+        state[d] = Integer.rotateLeft(state[d] ^ state[a], 8);
+        state[c] += state[d];
+        state[b] = Integer.rotateLeft(state[b] ^ state[c], 7);
+    }"
+M03,python,https://github.com/pydantic/pydantic,MIT,d9c7ac50cf3b1c6c273179eabe656252fdae60e3,pydantic/_internal/_contextlib.py,77-84,https://github.com/pydantic/pydantic/blob/d9c7ac50cf3b1c6c273179eabe656252fdae60e3/pydantic/_internal/_contextlib.py#L77-L84,2026-11-02,,contextmanager,5,"def <MASK>(func: Callable[_P, Iterator[_T]]) -> Callable[_P, _GeneratorContextManager[_T]]:
+    @wraps(func)
+    def helper(*args: _P.args, **kwargs: _P.kwargs) -> _GeneratorContextManager[_T]:
+        return _GeneratorContextManager(func(*args, **kwargs))
+    return helper"
+M04,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,financial/ordinary_annuity_future_value.py,22-47,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/financial/ordinary_annuity_future_value.py#L22-L47,2026-09-23,,ordinary_annuity_future_value,8,"def <MASK>(
+    term_payment: float, number_of_payments: int, term_interest_rate: float
+) -> float:
+    annuity_factor = (
+        ((1 + term_interest_rate) ** number_of_payments) - 1
+    ) / term_interest_rate
+    future_value = term_payment * annuity_factor
+    return future_value"
+M05,python,https://github.com/pydantic/pydantic,MIT,d9c7ac50cf3b1c6c273179eabe656252fdae60e3,pydantic/_internal/_core_utils.py,55-75,https://github.com/pydantic/pydantic/blob/d9c7ac50cf3b1c6c273179eabe656252fdae60e3/pydantic/_internal/_core_utils.py#L55-L75,2026-08-18,,as_ser_schema,8,"def <MASK>(schema: CoreSchema) -> core_schema.SerSchema:
+    if schema['type'] == 'function-plain' or schema['type'] == 'function-wrap':
+        if (ser_schema := schema.get('serialization')) is not None:
+            return ser_schema
+        if schema['type'] == 'function-plain':
+            return core_schema.any_schema()
+        return <MASK>(schema['schema'])
+    return schema"
+M06,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,machine_learning/mean_shift.py,125-148,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/machine_learning/mean_shift.py#L125-L148,2026-09-14,,merge_centroids,10,"def <MASK>(
+    centroids: list[list[float]], bandwidth: float
+) -> list[list[float]]:
+    merged: list[list[float]] = []
+    for centroid in centroids:
+        if all(
+            euclidean_distance(centroid, existing) >= bandwidth for existing in merged
+        ):
+            merged.append(centroid)
+    return merged"
+M07,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,machine_learning/naive_bayes_text_classification.py,170-189,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/machine_learning/naive_bayes_text_classification.py#L170-L189,2026-09-14,,build_toy_dataset,11,"def <MASK>() -> tuple[list[str], list[str]]:
+    texts = [
+        ""buy cheap meds now"",
+        ""cheap meds available online"",
+        ""win cash prizes now"",
+        ""project meeting schedule attached"",
+        ""let us discuss the project timeline"",
+        ""team meeting moved to monday"",
+    ]
+    labels = [""spam"", ""spam"", ""spam"", ""ham"", ""ham"", ""ham""]
+    return texts, labels"
+M08,java,https://github.com/apache/commons-lang,Apache-2.0,102eeb6425493777fedd5a7176c8369f82885bf8,src/main/java/org/apache/commons/lang3/Range.java,244-248,https://github.com/apache/commons-lang/blob/102eeb6425493777fedd5a7176c8369f82885bf8/src/main/java/org/apache/commons/lang3/Range.java#L244-L248,2026-09-05,Range,requireNotNaN,5,"private static void <MASK>(final Object element, final String name) {
+        if (isNaN(element)) {
+            throw new IllegalArgumentException(name + "" must not be NaN"");
+        }
+    }"
+M09,java,https://github.com/TheAlgorithms/Java,MIT,21a233557dc502dc624028720b060ab9fc3ec8ee,src/main/java/com/thealgorithms/streaming/ComplementaryFilter.java,97-101,https://github.com/TheAlgorithms/Java/blob/21a233557dc502dc624028720b060ab9fc3ec8ee/src/main/java/com/thealgorithms/streaming/ComplementaryFilter.java#L97-L101,2026-09-22,ComplementaryFilter,ofTimeConstant,5,"public static ComplementaryFilter <MASK>(double timeConstant, double samplingInterval) {
+        requirePositive(timeConstant, ""time constant"");
+        requirePositive(samplingInterval, ""sampling interval"");
+        return new ComplementaryFilter(timeConstant / (timeConstant + samplingInterval));
+    }"
+M10,java,https://github.com/apache/commons-codec,Apache-2.0,86ba0b00528508cd214f5b422ee2829e5aaf7575,src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,1092-1097,https://github.com/apache/commons-codec/blob/86ba0b00528508cd214f5b422ee2829e5aaf7575/src/main/java/org/apache/commons/codec/binary/BaseNCodec.java#L1092-L1097,2026-09-18,BaseNCodec,validateCanonicalEnd,6,"void <MASK>(final boolean padded, final Context context) {
+        validateCanonicalPadding(padded, context);
+        if (context.strictSeparatorPos != 0 || context.currentLinePos != 0) {
+            throw new IllegalArgumentException(""Strict decoding: Missing or incomplete final line separator."");
+        }
+    }"
+M11,java,https://github.com/apache/commons-io,Apache-2.0,2692e2477a8b0eaa15a3536d840946b8bbc1d514,src/main/java/org/apache/commons/io/serialization/ValidatingObjectInputStream.java,508-514,https://github.com/apache/commons-io/blob/2692e2477a8b0eaa15a3536d840946b8bbc1d514/src/main/java/org/apache/commons/io/serialization/ValidatingObjectInputStream.java#L508-L514,2026-10-17,ValidatingObjectInputStream,invokeFilter,7,"private static Object <MASK>(final Method method, final Object filter, final Object[] args) throws Throwable {
+        try {
+            return method.invoke(filter, args);
+        } catch (final InvocationTargetException e) {
+            throw e.getCause();
+        }
+    }"
+M12,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,genetic_algorithm/travelling_salesman_problem.py,132-168,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/genetic_algorithm/travelling_salesman_problem.py#L132-L168,2026-09-21,,fitness,18,"def <MASK>(
+    cities: dict[int, list[int]],
+    chromosomes: list[list[int]],
+    best_path: list[int],
+    best_distance: float,
+) -> tuple[list[float], list[int], float]:
+    fitness_matrix = []
+    new_best_path = best_path
+    new_best_distance = best_distance
+    for chromosome in chromosomes:
+        total_distance = 0.0
+        for i in range(len(chromosome) - 1):
+            total_distance += distance(cities[chromosome[i]], cities[chromosome[i + 1]])
+        fitness_matrix.append(1 / total_distance)
+        if total_distance < new_best_distance:
+            new_best_path = chromosome
+            new_best_distance = total_distance
+    return fitness_matrix, new_best_path, new_best_distance"
+M13,python,https://github.com/pydantic/pydantic,MIT,d9c7ac50cf3b1c6c273179eabe656252fdae60e3,pydantic-core/python/pydantic_core/core_schema.py,3762-3791,https://github.com/pydantic/pydantic/blob/d9c7ac50cf3b1c6c273179eabe656252fdae60e3/pydantic-core/python/pydantic_core/core_schema.py#L3762-L3791,2026-08-05,,named_tuple_field,14,"def <MASK>(
+    name: str,
+    schema: CoreSchema,
+    *,
+    validation_alias: str | list[str | int] | list[list[str | int]] | None = None,
+    metadata: dict[str, Any] | None = None,
+) -> NamedTupleField:
+    return _dict_not_none(
+        type='named-tuple-field',
+        name=name,
+        schema=schema,
+        validation_alias=validation_alias,
+        metadata=metadata,
+    )"
+M14,java,https://github.com/google/guava,Apache-2.0,cdb3863e02e9e728848727b3c132f94f8c22cd26,guava/src/com/google/common/collect/HashBiMap.java,341-347,https://github.com/google/guava/blob/cdb3863e02e9e728848727b3c132f94f8c22cd26/guava/src/com/google/common/collect/HashBiMap.java#L341-L347,2026-10-31,HashBiMap,bucketLengthVToK,7,"private static int <MASK>(@Nullable Node<?, ?> bucketHead) {
+    int length = 0;
+    for (Node<?, ?> node = bucketHead; node != null; node = node.nextInVToKBucket) {
+      length++;
+    }
+    return length;
+  }"
+M15,java,https://github.com/apache/commons-lang,Apache-2.0,102eeb6425493777fedd5a7176c8369f82885bf8,src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,545-551,https://github.com/apache/commons-lang/blob/102eeb6425493777fedd5a7176c8369f82885bf8/src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java#L545-L551,2026-11-01,Traversal,contains,7,"private boolean <MASK>(final Object value) {
+            if (visited == null) {
+                return false;
+            }
+            removeCollected();
+            return visited.<MASK>(new VisitedReference(value, null));
+        }"
+M16,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,machine_learning/loss_functions.py,886-923,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/machine_learning/loss_functions.py#L886-L923,2026-09-10,,symmetric_mean_absolute_percentage_error,9,"def <MASK>(
+    y_true: np.ndarray, y_pred: np.ndarray, epsilon: float = 1e-15
+) -> float:
+    if len(y_true) != len(y_pred):
+        raise ValueError(""Input arrays must have the same length."")
+    denominator = (np.abs(y_true) + np.abs(y_pred)) / 2.0
+    denominator = np.where(denominator == 0, epsilon, denominator)
+    smape_loss = np.abs(y_true - y_pred) / denominator
+    return np.mean(smape_loss)"
+M17,python,https://github.com/pydantic/pydantic,MIT,d9c7ac50cf3b1c6c273179eabe656252fdae60e3,pydantic/json_schema.py,787-819,https://github.com/pydantic/pydantic/blob/d9c7ac50cf3b1c6c273179eabe656252fdae60e3/pydantic/json_schema.py#L787-L819,2026-09-09,GenerateJsonSchema,build_decimal_pattern,10,"def <MASK>(self, schema: core_schema.DecimalSchema) -> str:
+    max_digits = schema.get('max_digits')
+    decimal_places = schema.get('decimal_places')
+    allow_inf_nan = schema.get('allow_inf_nan')
+    if allow_inf_nan is None:
+        allow_inf_nan = self._config.config_dict.get('allow_inf_nan', False)
+    if self.mode == 'validation':
+        return _decimal_validation_pattern(max_digits, decimal_places, allow_inf_nan)
+    else:
+        return _decimal_serialization_pattern(max_digits, decimal_places, allow_inf_nan)"
+M18,python,https://github.com/pydantic/pydantic,MIT,d9c7ac50cf3b1c6c273179eabe656252fdae60e3,pydantic/_internal/_type_refs.py,83-102,https://github.com/pydantic/pydantic/blob/d9c7ac50cf3b1c6c273179eabe656252fdae60e3/pydantic/_internal/_type_refs.py#L83-L102,2026-08-17,,any_type_ref,14,"def <MASK>(type_: Any, origin: Any | _NOT_PROVIDED = _NOT_PROVIDED) -> str:
+    BaseModel_ = import_cached_base_model()
+    if lenient_issubclass(type_, BaseModel_):
+        return model_type_ref(type_)
+    origin = get_origin(type_) if origin is _NOT_PROVIDED else origin
+    tp: Any = origin if origin is not None else type_
+    module_name = getattr(tp, '__module__', None)
+    if module_name is None:
+        module_name = '<No __module__>'
+    try:
+        qualname = getattr(tp, '__qualname__', f'<No __qualname__: {tp}>')
+    except Exception:
+        qualname = getattr(tp, '__qualname__', '<No __qualname__>')
+    return f'{module_name}.{qualname}:{id(tp)}{_args_ref(get_args(type_))}'"
+M19,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,bit_manipulation/parity.py,11-37,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/bit_manipulation/parity.py#L11-L37,2026-09-13,,parity,8,"def <MASK>(number: int) -> int:
+    if number < 0:
+        raise ValueError(""number must not be negative"")
+    p = 0
+    while number:
+        p ^= 1
+        number &= number - 1
+    return p"
+M20,java,https://github.com/google/gson,Apache-2.0,2bc8b5ea5b4a229e07f7823325434c91219633ac,gson/src/main/java/com/google/gson/internal/bind/util/ISO8601Utils.java,325-336,https://github.com/google/gson/blob/2bc8b5ea5b4a229e07f7823325434c91219633ac/gson/src/main/java/com/google/gson/internal/bind/util/ISO8601Utils.java#L325-L336,2026-11-27,ISO8601Utils,parseFully,9,"public static Date <MASK>(String dateStr) throws ParseException {
+    ParsePosition pos = new ParsePosition(0);
+    Date date = ISO8601Utils.parse(dateStr, pos);
+    int parseEnd = pos.getIndex();
+    if (parseEnd != dateStr.length()) {
+      throw new ParseException(""Failed to fully parse date ["" + dateStr + ""]"", parseEnd);
+    }
+    return date;
+  }"
+M21,java,https://github.com/TheAlgorithms/Java,MIT,21a233557dc502dc624028720b060ab9fc3ec8ee,src/main/java/com/thealgorithms/streaming/ExponentialMovingAverage.java,93-98,https://github.com/TheAlgorithms/Java/blob/21a233557dc502dc624028720b060ab9fc3ec8ee/src/main/java/com/thealgorithms/streaming/ExponentialMovingAverage.java#L93-L98,2026-09-09,ExponentialMovingAverage,ofSpan,6,"public static ExponentialMovingAverage <MASK>(double span) {
+        if (!(span >= 1.0) || !Double.isFinite(span)) {
+            throw new IllegalArgumentException(""The span must be finite and at least 1, but was "" + span);
+        }
+        return ofAlpha(2.0 / (span + 1.0));
+    }"
+M22,java,https://github.com/apache/commons-io,Apache-2.0,2692e2477a8b0eaa15a3536d840946b8bbc1d514,src/main/java/org/apache/commons/io/monitor/FileAlterationObserver.java,205-211,https://github.com/apache/commons-io/blob/2692e2477a8b0eaa15a3536d840946b8bbc1d514/src/main/java/org/apache/commons/io/monitor/FileAlterationObserver.java#L205-L211,2026-08-17,Builder,setMaxDepth,7,"public Builder <MASK>(final int maxDepth) {
+            if (maxDepth < 0) {
+                throw new IllegalArgumentException(""maxDepth must not be negative"");
+            }
+            this.maxDepth = maxDepth;
+            return asThis();
+        }"
+M23,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,scripts/find_and_fix_pep798.py,215-226,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/scripts/find_and_fix_pep798.py#L215-L226,2026-10-13,,iter_python_files,12,"def <MASK>(paths: Iterable[Path]) -> Iterator[Path]:
+    for path in paths:
+        if path.is_dir():
+            yield from sorted(
+                candidate
+                for candidate in path.rglob(""*.py"")
+                if not any(part.startswith(""."") for part in candidate.parent.parts)
+            )
+        elif path.suffix == "".py"" and not any(
+            part.startswith(""."") for part in path.parent.parts
+        ):
+            yield path"
+M24,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,graphs/graph_peripherality.py,128-147,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/graphs/graph_peripherality.py#L128-L147,2026-09-23,,find_peripheral_node,11,"def <MASK>(
+    eccentricities: list[tuple[int, float]],
+) -> tuple[int, float]:
+    return max(
+        eccentricities,
+        key=lambda node_eccentricity: (
+            node_eccentricity[1],
+            -node_eccentricity[0],
+        ),
+        default=(-1, float(""inf"")),
+    )"
+M25,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,maths/trailing_zeroes.py,6-34,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/maths/trailing_zeroes.py#L6-L34,2026-09-08,,trailing_zeroes,13,"def <MASK>(num: int) -> int:
+    ans = 0
+    if num < 0:
+        return -1
+    if num == 0:
+        return 1
+    while num > 0:
+        if num % 10 == 0:
+            ans += 1
+        else:
+            break
+        num //= 10
+    return ans"
+M26,java,https://github.com/apache/commons-collections,Apache-2.0,ca86c78df00c31d378a72a121b0cab393afafa19,src/main/java/org/apache/commons/collections4/properties/OrderedProperties.java,219-246,https://github.com/apache/commons-collections/blob/ca86c78df00c31d378a72a121b0cab393afafa19/src/main/java/org/apache/commons/collections4/properties/OrderedProperties.java#L219-L246,2026-07-30,OrderedProperties,orderedKeysIterator,22,"private Iterator<Object> <MASK>() {
+        final Iterator<Object> iterator = orderedKeys.iterator();
+        return new Iterator<Object>() {
+            private Object last;
+            @Override
+            public boolean hasNext() {
+                return iterator.hasNext();
+            }
+            @Override
+            public Object next() {
+                last = iterator.next();
+                return last;
+            }
+            @Override
+            public void remove() {
+                synchronized (OrderedProperties.this) {
+                    iterator.remove();
+                    OrderedProperties.super.remove(last);
+                }
+            }
+        };
+    }"
+M27,python,https://github.com/TheAlgorithms/Python,MIT,30507bbe41397065728167fb09aa820f9fce8dc7,backtracking/m_coloring_problem.py,1-18,https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/backtracking/m_coloring_problem.py#L1-L18,2026-09-15,,is_safe,10,"def <MASK>(
+    node: int,
+    color: int,
+    graph: list[list[int]],
+    num_vertices: int,
+    col: list[int],
+) -> bool:
+    return all(
+        not (graph[node][k] == 1 and col[k] == color) for k in range(num_vertices)
+    )"
+M28,java,https://github.com/TheAlgorithms/Java,MIT,21a233557dc502dc624028720b060ab9fc3ec8ee,src/main/java/com/thealgorithms/streaming/TimestampOrderChecker.java,118-123,https://github.com/TheAlgorithms/Java/blob/21a233557dc502dc624028720b060ab9fc3ec8ee/src/main/java/com/thealgorithms/streaming/TimestampOrderChecker.java#L118-L123,2026-11-17,TimestampOrderChecker,lastTimestamp,6,"public double <MASK>() {
+        if (!started) {
+            throw new IllegalStateException(""The checker has not seen any timestamp yet"");
+        }
+        return <MASK>;
+    }"
+M29,java,https://github.com/TheAlgorithms/Java,MIT,21a233557dc502dc624028720b060ab9fc3ec8ee,src/main/java/com/thealgorithms/streaming/DynamicTimeWarping.java,173-182,https://github.com/TheAlgorithms/Java/blob/21a233557dc502dc624028720b060ab9fc3ec8ee/src/main/java/com/thealgorithms/streaming/DynamicTimeWarping.java#L173-L182,2026-09-27,DynamicTimeWarping,requireSeries,10,"private static void <MASK>(double[] series, String name) {
+        if (series.length == 0) {
+            throw new IllegalArgumentException(""The "" + name + "" series must not be empty"");
+        }
+        for (double value : series) {
+            if (!Double.isFinite(value)) {
+                throw new IllegalArgumentException(""Samples must be finite, but the "" + name + "" series held "" + value);
+            }
+        }
+    }"
+M30,java,https://github.com/TheAlgorithms/Java,MIT,21a233557dc502dc624028720b060ab9fc3ec8ee,src/main/java/com/thealgorithms/streaming/TDigest.java,451-469,https://github.com/TheAlgorithms/Java/blob/21a233557dc502dc624028720b060ab9fc3ec8ee/src/main/java/com/thealgorithms/streaming/TDigest.java#L451-L469,2026-10-09,TDigest,sortByMean,18,"private static void <MASK>(double[] means, double[] weights, int from, int to) {
+        int low = from;
+        int high = to;
+        while (low < high) {
+            if (high - low < INSERTION_SORT_THRESHOLD) {
+                insertionSort(means, weights, low, high);
+                return;
+            }
+            int pivotIndex = partition(means, weights, low, high);
+            if (pivotIndex - low < high - pivotIndex) {
+                <MASK>(means, weights, low, pivotIndex - 1);
+                low = pivotIndex + 1;
+            } else {
+                <MASK>(means, weights, pivotIndex + 1, high);
+                high = pivotIndex - 1;
+            }
+        }
+    }"

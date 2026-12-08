@@ -1,0 +1,366 @@
+{
+ "M01": [
+  {
+   "label": "A",
+   "name": "createParseException"
+  },
+  {
+   "label": "B",
+   "name": "toNumberFormatException"
+  },
+  {
+   "label": "C",
+   "name": "newNumberFormatException"
+  },
+  {
+   "label": "D",
+   "name": "createNumberFormatException"
+  }
+ ],
+ "M02": [
+  {
+   "label": "A",
+   "name": "quarterRound"
+  }
+ ],
+ "M03": [
+  {
+   "label": "A",
+   "name": "contextmanager"
+  }
+ ],
+ "M04": [
+  {
+   "label": "A",
+   "name": "calculate_annuity_future_value"
+  },
+  {
+   "label": "B",
+   "name": "future_value_of_annuity"
+  },
+  {
+   "label": "C",
+   "name": "ordinary_annuity_future_value"
+  },
+  {
+   "label": "D",
+   "name": "future_value_of_ordinary_annuity"
+  }
+ ],
+ "M05": [
+  {
+   "label": "A",
+   "name": "as_ser_schema"
+  },
+  {
+   "label": "B",
+   "name": "get_serialization_schema"
+  },
+  {
+   "label": "C",
+   "name": "unwrap_function_serialization_schema"
+  }
+ ],
+ "M06": [
+  {
+   "label": "A",
+   "name": "merge_centroids"
+  },
+  {
+   "label": "B",
+   "name": "merge_close_centroids"
+  }
+ ],
+ "M07": [
+  {
+   "label": "A",
+   "name": "build_toy_dataset"
+  },
+  {
+   "label": "B",
+   "name": "sample_spam_dataset"
+  },
+  {
+   "label": "C",
+   "name": "load_sample_spam_dataset"
+  },
+  {
+   "label": "D",
+   "name": "get_sample_spam_dataset"
+  }
+ ],
+ "M08": [
+  {
+   "label": "A",
+   "name": "requireNotNaN"
+  },
+  {
+   "label": "B",
+   "name": "checkNotNaN"
+  }
+ ],
+ "M09": [
+  {
+   "label": "A",
+   "name": "ofTimeConstant"
+  },
+  {
+   "label": "B",
+   "name": "fromTimeConstant"
+  },
+  {
+   "label": "C",
+   "name": "createFromTimeConstant"
+  }
+ ],
+ "M10": [
+  {
+   "label": "A",
+   "name": "validateFinalPaddingAndSeparator"
+  },
+  {
+   "label": "B",
+   "name": "validateCanonicalEnd"
+  },
+  {
+   "label": "C",
+   "name": "validateStrictDecodingEnd"
+  },
+  {
+   "label": "D",
+   "name": "validateStrictEnd"
+  }
+ ],
+ "M11": [
+  {
+   "label": "A",
+   "name": "invokeFilterMethod"
+  },
+  {
+   "label": "B",
+   "name": "invokeFilter"
+  },
+  {
+   "label": "C",
+   "name": "invokeUnwrappingException"
+  }
+ ],
+ "M12": [
+  {
+   "label": "A",
+   "name": "evaluate_population_fitness"
+  },
+  {
+   "label": "B",
+   "name": "calculate_fitness"
+  },
+  {
+   "label": "C",
+   "name": "fitness"
+  }
+ ],
+ "M13": [
+  {
+   "label": "A",
+   "name": "named_tuple_field"
+  }
+ ],
+ "M14": [
+  {
+   "label": "A",
+   "name": "bucketLengthVToK"
+  },
+  {
+   "label": "B",
+   "name": "countBucketNodes"
+  },
+  {
+   "label": "C",
+   "name": "bucketLength"
+  }
+ ],
+ "M15": [
+  {
+   "label": "A",
+   "name": "isVisited"
+  },
+  {
+   "label": "B",
+   "name": "contains"
+  }
+ ],
+ "M16": [
+  {
+   "label": "A",
+   "name": "calculate_smape"
+  },
+  {
+   "label": "B",
+   "name": "symmetric_mean_absolute_percentage_error"
+  }
+ ],
+ "M17": [
+  {
+   "label": "A",
+   "name": "decimal_schema"
+  },
+  {
+   "label": "B",
+   "name": "build_decimal_pattern"
+  }
+ ],
+ "M18": [
+  {
+   "label": "A",
+   "name": "get_type_ref"
+  },
+  {
+   "label": "B",
+   "name": "any_type_ref"
+  }
+ ],
+ "M19": [
+  {
+   "label": "A",
+   "name": "parity_of_set_bits"
+  },
+  {
+   "label": "B",
+   "name": "get_parity"
+  },
+  {
+   "label": "C",
+   "name": "compute_bit_parity"
+  },
+  {
+   "label": "D",
+   "name": "parity"
+  }
+ ],
+ "M20": [
+  {
+   "label": "A",
+   "name": "parseFully"
+  },
+  {
+   "label": "B",
+   "name": "parseIso8601Date"
+  }
+ ],
+ "M21": [
+  {
+   "label": "A",
+   "name": "ofSpan"
+  }
+ ],
+ "M22": [
+  {
+   "label": "A",
+   "name": "setMaxDepth"
+  },
+  {
+   "label": "B",
+   "name": "maxDepth"
+  }
+ ],
+ "M23": [
+  {
+   "label": "A",
+   "name": "iter_python_files"
+  }
+ ],
+ "M24": [
+  {
+   "label": "A",
+   "name": "get_max_eccentricity_node"
+  },
+  {
+   "label": "B",
+   "name": "find_peripheral_node"
+  },
+  {
+   "label": "C",
+   "name": "select_max_eccentricity_node"
+  },
+  {
+   "label": "D",
+   "name": "find_max_eccentricity_node"
+  }
+ ],
+ "M25": [
+  {
+   "label": "A",
+   "name": "trailing_zeroes"
+  },
+  {
+   "label": "B",
+   "name": "count_trailing_zeros"
+  }
+ ],
+ "M26": [
+  {
+   "label": "A",
+   "name": "keyIterator"
+  },
+  {
+   "label": "B",
+   "name": "orderedKeysIterator"
+  },
+  {
+   "label": "C",
+   "name": "createOrderedKeyIterator"
+  }
+ ],
+ "M27": [
+  {
+   "label": "A",
+   "name": "is_safe"
+  },
+  {
+   "label": "B",
+   "name": "is_color_valid"
+  },
+  {
+   "label": "C",
+   "name": "is_color_safe"
+  }
+ ],
+ "M28": [
+  {
+   "label": "A",
+   "name": "getLastTimestamp"
+  },
+  {
+   "label": "B",
+   "name": "getMaxTimestamp"
+  },
+  {
+   "label": "C",
+   "name": "lastTimestamp"
+  }
+ ],
+ "M29": [
+  {
+   "label": "A",
+   "name": "validateSeries"
+  },
+  {
+   "label": "B",
+   "name": "requireSeries"
+  }
+ ],
+ "M30": [
+  {
+   "label": "A",
+   "name": "quickSort"
+  },
+  {
+   "label": "B",
+   "name": "sortByMean"
+  },
+  {
+   "label": "C",
+   "name": "quickSortMeansAndWeights"
+  }
+ ]
+}

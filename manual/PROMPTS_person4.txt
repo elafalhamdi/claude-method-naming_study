@@ -1,0 +1,687 @@
+===== PROMPT 55 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(number: int) -> int:
+    if number < 0:
+        raise ValueError("number must not be negative")
+    p = 0
+    while number:
+        p ^= 1
+        number &= number - 1
+    return p
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 56 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```python
+def <MASK>() -> Path:
+    script_path = Path(__file__).resolve()
+    if root := git_root():
+        try:
+            return script_path.relative_to(root.resolve())
+        except ValueError:
+            pass
+    return script_path
+```
+Name: script_display_path
+
+Example 2:
+```python
+def <MASK>(current: list[int]) -> list[int]:
+    next_gen = []
+    for i in range(len(current)):
+        left = current[i - 1] if i > 0 else 0
+        center = current[i]
+        right = current[i + 1] if i < len(current) - 1 else 0
+        pattern = (left << 2) | (center << 1) | right
+        next_gen.append((30 >> pattern) & 1)
+    return next_gen
+```
+Name: rule_30_step
+
+Example 3:
+```python
+def <MASK>(
+    permeability: float = VACUUM_PERMEABILITY,
+    permittivity: float = VACUUM_PERMITTIVITY,
+) -> float:
+    if permeability <= 0:
+        raise ValueError("Permeability must be positive")
+    if permittivity <= 0:
+        raise ValueError("Permittivity must be positive")
+    return math.sqrt(permeability / permittivity)
+```
+Name: electromagnetic_wave_impedance
+
+Now the method to name:
+```python
+def <MASK>(number: int) -> int:
+    if number < 0:
+        raise ValueError("number must not be negative")
+    p = 0
+    while number:
+        p ^= 1
+        number &= number - 1
+    return p
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 57 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(number: int) -> int:
+    if number < 0:
+        raise ValueError("number must not be negative")
+    p = 0
+    while number:
+        p ^= 1
+        number &= number - 1
+    return p
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one snake_case method name built from the action and the target>
+
+
+===== PROMPT 58 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public static Date <MASK>(String dateStr) throws ParseException {
+    ParsePosition pos = new ParsePosition(0);
+    Date date = ISO8601Utils.parse(dateStr, pos);
+    int parseEnd = pos.getIndex();
+    if (parseEnd != dateStr.length()) {
+      throw new ParseException("Failed to fully parse date [" + dateStr + "]", parseEnd);
+    }
+    return date;
+  }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 59 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+public static Date <MASK>(String dateStr) throws ParseException {
+    ParsePosition pos = new ParsePosition(0);
+    Date date = ISO8601Utils.parse(dateStr, pos);
+    int parseEnd = pos.getIndex();
+    if (parseEnd != dateStr.length()) {
+      throw new ParseException("Failed to fully parse date [" + dateStr + "]", parseEnd);
+    }
+    return date;
+  }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 60 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public static Date <MASK>(String dateStr) throws ParseException {
+    ParsePosition pos = new ParsePosition(0);
+    Date date = ISO8601Utils.parse(dateStr, pos);
+    int parseEnd = pos.getIndex();
+    if (parseEnd != dateStr.length()) {
+      throw new ParseException("Failed to fully parse date [" + dateStr + "]", parseEnd);
+    }
+    return date;
+  }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+
+===== PROMPT 61 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public static ExponentialMovingAverage <MASK>(double span) {
+        if (!(span >= 1.0) || !Double.isFinite(span)) {
+            throw new IllegalArgumentException("The span must be finite and at least 1, but was " + span);
+        }
+        return ofAlpha(2.0 / (span + 1.0));
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 62 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+public static ExponentialMovingAverage <MASK>(double span) {
+        if (!(span >= 1.0) || !Double.isFinite(span)) {
+            throw new IllegalArgumentException("The span must be finite and at least 1, but was " + span);
+        }
+        return ofAlpha(2.0 / (span + 1.0));
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 63 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public static ExponentialMovingAverage <MASK>(double span) {
+        if (!(span >= 1.0) || !Double.isFinite(span)) {
+            throw new IllegalArgumentException("The span must be finite and at least 1, but was " + span);
+        }
+        return ofAlpha(2.0 / (span + 1.0));
+    }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+
+===== PROMPT 64 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public Builder <MASK>(final int maxDepth) {
+            if (maxDepth < 0) {
+                throw new IllegalArgumentException("maxDepth must not be negative");
+            }
+            this.maxDepth = maxDepth;
+            return asThis();
+        }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 65 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+public Builder <MASK>(final int maxDepth) {
+            if (maxDepth < 0) {
+                throw new IllegalArgumentException("maxDepth must not be negative");
+            }
+            this.maxDepth = maxDepth;
+            return asThis();
+        }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 66 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+public Builder <MASK>(final int maxDepth) {
+            if (maxDepth < 0) {
+                throw new IllegalArgumentException("maxDepth must not be negative");
+            }
+            this.maxDepth = maxDepth;
+            return asThis();
+        }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+
+===== PROMPT 67 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(paths: Iterable[Path]) -> Iterator[Path]:
+    for path in paths:
+        if path.is_dir():
+            yield from sorted(
+                candidate
+                for candidate in path.rglob("*.py")
+                if not any(part.startswith(".") for part in candidate.parent.parts)
+            )
+        elif path.suffix == ".py" and not any(
+            part.startswith(".") for part in path.parent.parts
+        ):
+            yield path
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 68 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```python
+def <MASK>() -> Path:
+    script_path = Path(__file__).resolve()
+    if root := git_root():
+        try:
+            return script_path.relative_to(root.resolve())
+        except ValueError:
+            pass
+    return script_path
+```
+Name: script_display_path
+
+Example 2:
+```python
+def <MASK>(current: list[int]) -> list[int]:
+    next_gen = []
+    for i in range(len(current)):
+        left = current[i - 1] if i > 0 else 0
+        center = current[i]
+        right = current[i + 1] if i < len(current) - 1 else 0
+        pattern = (left << 2) | (center << 1) | right
+        next_gen.append((30 >> pattern) & 1)
+    return next_gen
+```
+Name: rule_30_step
+
+Example 3:
+```python
+def <MASK>(
+    permeability: float = VACUUM_PERMEABILITY,
+    permittivity: float = VACUUM_PERMITTIVITY,
+) -> float:
+    if permeability <= 0:
+        raise ValueError("Permeability must be positive")
+    if permittivity <= 0:
+        raise ValueError("Permittivity must be positive")
+    return math.sqrt(permeability / permittivity)
+```
+Name: electromagnetic_wave_impedance
+
+Now the method to name:
+```python
+def <MASK>(paths: Iterable[Path]) -> Iterator[Path]:
+    for path in paths:
+        if path.is_dir():
+            yield from sorted(
+                candidate
+                for candidate in path.rglob("*.py")
+                if not any(part.startswith(".") for part in candidate.parent.parts)
+            )
+        elif path.suffix == ".py" and not any(
+            part.startswith(".") for part in path.parent.parts
+        ):
+            yield path
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 69 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(paths: Iterable[Path]) -> Iterator[Path]:
+    for path in paths:
+        if path.is_dir():
+            yield from sorted(
+                candidate
+                for candidate in path.rglob("*.py")
+                if not any(part.startswith(".") for part in candidate.parent.parts)
+            )
+        elif path.suffix == ".py" and not any(
+            part.startswith(".") for part in path.parent.parts
+        ):
+            yield path
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one snake_case method name built from the action and the target>
+
+
+===== PROMPT 70 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(
+    eccentricities: list[tuple[int, float]],
+) -> tuple[int, float]:
+    return max(
+        eccentricities,
+        key=lambda node_eccentricity: (
+            node_eccentricity[1],
+            -node_eccentricity[0],
+        ),
+        default=(-1, float("inf")),
+    )
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 71 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```python
+def <MASK>() -> Path:
+    script_path = Path(__file__).resolve()
+    if root := git_root():
+        try:
+            return script_path.relative_to(root.resolve())
+        except ValueError:
+            pass
+    return script_path
+```
+Name: script_display_path
+
+Example 2:
+```python
+def <MASK>(current: list[int]) -> list[int]:
+    next_gen = []
+    for i in range(len(current)):
+        left = current[i - 1] if i > 0 else 0
+        center = current[i]
+        right = current[i + 1] if i < len(current) - 1 else 0
+        pattern = (left << 2) | (center << 1) | right
+        next_gen.append((30 >> pattern) & 1)
+    return next_gen
+```
+Name: rule_30_step
+
+Example 3:
+```python
+def <MASK>(
+    permeability: float = VACUUM_PERMEABILITY,
+    permittivity: float = VACUUM_PERMITTIVITY,
+) -> float:
+    if permeability <= 0:
+        raise ValueError("Permeability must be positive")
+    if permittivity <= 0:
+        raise ValueError("Permittivity must be positive")
+    return math.sqrt(permeability / permittivity)
+```
+Name: electromagnetic_wave_impedance
+
+Now the method to name:
+```python
+def <MASK>(
+    eccentricities: list[tuple[int, float]],
+) -> tuple[int, float]:
+    return max(
+        eccentricities,
+        key=lambda node_eccentricity: (
+            node_eccentricity[1],
+            -node_eccentricity[0],
+        ),
+        default=(-1, float("inf")),
+    )
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+
+===== PROMPT 72 =====
+
+You are an expert software engineer who names methods. Follow the output format exactly.
+
+The name of the following Python method was replaced by <MASK>. Suggest the single best name for it, using snake_case naming. Do not use the word 'MASK'.
+
+```python
+def <MASK>(
+    eccentricities: list[tuple[int, float]],
+) -> tuple[int, float]:
+    return max(
+        eccentricities,
+        key=lambda node_eccentricity: (
+            node_eccentricity[1],
+            -node_eccentricity[0],
+        ),
+        default=(-1, float("inf")),
+    )
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one snake_case method name built from the action and the target>
+
+

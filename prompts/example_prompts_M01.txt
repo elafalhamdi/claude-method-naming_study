@@ -1,0 +1,101 @@
+######## zero_shot (method M01)
+[system] You are an expert software engineer who names methods. Follow the output format exactly.
+[user]
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private static NumberFormatException <MASK>(final String str, final ArithmeticException cause) {
+        final NumberFormatException nfe = new NumberFormatException("The fraction could not be parsed from '" + str + "': " + cause.getMessage());
+        nfe.initCause(cause);
+        return nfe;
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+######## few_shot (method M01)
+[system] You are an expert software engineer who names methods. Follow the output format exactly.
+[user]
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+Here are three solved examples.
+
+Example 1:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int index) {
+        for (int i = index; i < data.length; i++) {
+            if (occupied[i]) {
+                return data[i];
+            }
+        }
+        return Integer.MAX_VALUE;
+    }
+```
+Name: nearestOccupiedValueAtOrAfter
+
+Example 2:
+```java
+private static int <MASK>(final int[] data, final boolean[] occupied, final int value) {
+        int lo = 0;
+        int hi = data.length;
+        while (lo < hi) {
+            final int mid = lo + (hi - lo) / 2;
+            final int probe = nearestOccupiedValueAtOrAfter(data, occupied, mid);
+            if (probe != Integer.MAX_VALUE && probe <= value) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
+        }
+        return lo;
+    }
+```
+Name: findInsertionIndex
+
+Example 3:
+```java
+private static void <MASK>(byte[][] values, String name) {
+        if (values == null) {
+            throw new IllegalArgumentException(name + " must not be null");
+        }
+        for (byte[] value : values) {
+            if (value == null || value.length != HASH_BYTES) {
+                throw new IllegalArgumentException(name + " values must be exactly " + HASH_BYTES + " bytes long");
+            }
+        }
+    }
+```
+Name: validateValues
+
+Now the method to name:
+```java
+private static NumberFormatException <MASK>(final String str, final ArithmeticException cause) {
+        final NumberFormatException nfe = new NumberFormatException("The fraction could not be parsed from '" + str + "': " + cause.getMessage());
+        nfe.initCause(cause);
+        return nfe;
+    }
+```
+
+Answer with the method name only, with no explanation and no code formatting.
+
+######## summarise_then_name (method M01)
+[system] You are an expert software engineer who names methods. Follow the output format exactly.
+[user]
+The name of the following Java method was replaced by <MASK>. Suggest the single best name for it, using camelCase naming. Do not use the word 'MASK'.
+
+```java
+private static NumberFormatException <MASK>(final String str, final ArithmeticException cause) {
+        final NumberFormatException nfe = new NumberFormatException("The fraction could not be parsed from '" + str + "': " + cause.getMessage());
+        nfe.initCause(cause);
+        return nfe;
+    }
+```
+
+Work in exactly these steps and use exactly these labels:
+Summary: <one sentence describing what the method does>
+Purpose: <its purpose>
+Action: <the key action, a verb>
+Target: <the main entity it works on>
+Name: <one camelCase method name built from the action and the target>
+
+90 requests would be sent to claude-sonnet-5-5
