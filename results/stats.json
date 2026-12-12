@@ -1,0 +1,401 @@
+{
+ "auto": [
+  {
+   "Strategy": "Zero-shot",
+   "Lang": "all",
+   "n": 30,
+   "EM": 0.2,
+   "Sim.": 0.7396866666666667,
+   "Hit@0.7": 0.6333333333333333
+  },
+  {
+   "Strategy": "Zero-shot",
+   "Lang": "java",
+   "n": 15,
+   "EM": 0.13333333333333333,
+   "Sim.": 0.7467266666666666,
+   "Hit@0.7": 0.6666666666666666
+  },
+  {
+   "Strategy": "Zero-shot",
+   "Lang": "python",
+   "n": 15,
+   "EM": 0.26666666666666666,
+   "Sim.": 0.7326466666666666,
+   "Hit@0.7": 0.6
+  },
+  {
+   "Strategy": "Few-shot",
+   "Lang": "all",
+   "n": 30,
+   "EM": 0.23333333333333334,
+   "Sim.": 0.7055199999999999,
+   "Hit@0.7": 0.5333333333333333
+  },
+  {
+   "Strategy": "Few-shot",
+   "Lang": "java",
+   "n": 15,
+   "EM": 0.2,
+   "Sim.": 0.6895266666666665,
+   "Hit@0.7": 0.5333333333333333
+  },
+  {
+   "Strategy": "Few-shot",
+   "Lang": "python",
+   "n": 15,
+   "EM": 0.26666666666666666,
+   "Sim.": 0.7215133333333335,
+   "Hit@0.7": 0.5333333333333333
+  },
+  {
+   "Strategy": "Summarise-then-name",
+   "Lang": "all",
+   "n": 30,
+   "EM": 0.2,
+   "Sim.": 0.7127,
+   "Hit@0.7": 0.5666666666666667
+  },
+  {
+   "Strategy": "Summarise-then-name",
+   "Lang": "java",
+   "n": 15,
+   "EM": 0.2,
+   "Sim.": 0.7378133333333332,
+   "Hit@0.7": 0.6
+  },
+  {
+   "Strategy": "Summarise-then-name",
+   "Lang": "python",
+   "n": 15,
+   "EM": 0.2,
+   "Sim.": 0.6875866666666667,
+   "Hit@0.7": 0.5333333333333333
+  }
+ ],
+ "thresholds": [
+  {
+   "Strategy": "Zero-shot",
+   "Median sim.": 0.8287,
+   ">=0.5": 0.7666666666666667,
+   ">=0.6": 0.7,
+   ">=0.7": 0.6333333333333333,
+   ">=0.8": 0.5666666666666667,
+   ">=0.9": 0.26666666666666666
+  },
+  {
+   "Strategy": "Few-shot",
+   "Median sim.": 0.76155,
+   ">=0.5": 0.7333333333333333,
+   ">=0.6": 0.6333333333333333,
+   ">=0.7": 0.5333333333333333,
+   ">=0.8": 0.4666666666666667,
+   ">=0.9": 0.3
+  },
+  {
+   "Strategy": "Summarise-then-name",
+   "Median sim.": 0.72835,
+   ">=0.5": 0.8,
+   ">=0.6": 0.7,
+   ">=0.7": 0.5666666666666667,
+   ">=0.8": 0.4,
+   ">=0.9": 0.3
+  }
+ ],
+ "n_raters": 8,
+ "krippendorff_alpha": {
+  "clarity": 0.2412455984964802,
+  "purpose": 0.24964495629466454,
+  "accuracy": 0.197579163486864
+ },
+ "AI judge": [
+  {
+   "Source": "Original",
+   "Lang": "all",
+   "n": 30,
+   "AI judge mean (1-5)": 4.055555555555555
+  },
+  {
+   "Source": "Original",
+   "Lang": "java",
+   "n": 15,
+   "AI judge mean (1-5)": 4.066666666666666
+  },
+  {
+   "Source": "Original",
+   "Lang": "python",
+   "n": 15,
+   "AI judge mean (1-5)": 4.044444444444445
+  },
+  {
+   "Source": "Zero-shot",
+   "Lang": "all",
+   "n": 30,
+   "AI judge mean (1-5)": 4.511111111111111
+  },
+  {
+   "Source": "Zero-shot",
+   "Lang": "java",
+   "n": 15,
+   "AI judge mean (1-5)": 4.533333333333333
+  },
+  {
+   "Source": "Zero-shot",
+   "Lang": "python",
+   "n": 15,
+   "AI judge mean (1-5)": 4.48888888888889
+  },
+  {
+   "Source": "Few-shot",
+   "Lang": "all",
+   "n": 30,
+   "AI judge mean (1-5)": 4.411111111111111
+  },
+  {
+   "Source": "Few-shot",
+   "Lang": "java",
+   "n": 15,
+   "AI judge mean (1-5)": 4.266666666666667
+  },
+  {
+   "Source": "Few-shot",
+   "Lang": "python",
+   "n": 15,
+   "AI judge mean (1-5)": 4.555555555555556
+  },
+  {
+   "Source": "Summarise-then-name",
+   "Lang": "all",
+   "n": 30,
+   "AI judge mean (1-5)": 4.633333333333334
+  },
+  {
+   "Source": "Summarise-then-name",
+   "Lang": "java",
+   "n": 15,
+   "AI judge mean (1-5)": 4.711111111111111
+  },
+  {
+   "Source": "Summarise-then-name",
+   "Lang": "python",
+   "n": 15,
+   "AI judge mean (1-5)": 4.555555555555555
+  }
+ ],
+ "Human": [
+  {
+   "Source": "Original",
+   "Lang": "all",
+   "n": 20,
+   "Human mean (1-5)": 3.6895833333333337
+  },
+  {
+   "Source": "Original",
+   "Lang": "java",
+   "n": 10,
+   "Human mean (1-5)": 3.829166666666667
+  },
+  {
+   "Source": "Original",
+   "Lang": "python",
+   "n": 10,
+   "Human mean (1-5)": 3.55
+  },
+  {
+   "Source": "Zero-shot",
+   "Lang": "all",
+   "n": 20,
+   "Human mean (1-5)": 3.9520833333333343
+  },
+  {
+   "Source": "Zero-shot",
+   "Lang": "java",
+   "n": 10,
+   "Human mean (1-5)": 4.070833333333333
+  },
+  {
+   "Source": "Zero-shot",
+   "Lang": "python",
+   "n": 10,
+   "Human mean (1-5)": 3.833333333333333
+  },
+  {
+   "Source": "Few-shot",
+   "Lang": "all",
+   "n": 20,
+   "Human mean (1-5)": 3.979166666666668
+  },
+  {
+   "Source": "Few-shot",
+   "Lang": "java",
+   "n": 10,
+   "Human mean (1-5)": 3.9375
+  },
+  {
+   "Source": "Few-shot",
+   "Lang": "python",
+   "n": 10,
+   "Human mean (1-5)": 4.020833333333333
+  },
+  {
+   "Source": "Summarise-then-name",
+   "Lang": "all",
+   "n": 20,
+   "Human mean (1-5)": 4.058333333333333
+  },
+  {
+   "Source": "Summarise-then-name",
+   "Lang": "java",
+   "n": 10,
+   "Human mean (1-5)": 4.125
+  },
+  {
+   "Source": "Summarise-then-name",
+   "Lang": "python",
+   "n": 10,
+   "Human mean (1-5)": 3.991666666666667
+  }
+ ],
+ "tests": [
+  {
+   "Measure": "Similarity (30)",
+   "Comparison": "Zero-shot vs Few-shot",
+   "n (non-tied)": 9,
+   "p": 0.49609375,
+   "p (Holm)": 1.0,
+   "rank-biserial r": 0.28888888888888886
+  },
+  {
+   "Measure": "Similarity (30)",
+   "Comparison": "Zero-shot vs Summarise-then-name",
+   "n (non-tied)": 16,
+   "p": 0.668548583984375,
+   "p (Holm)": 1.0,
+   "rank-biserial r": 0.1323529411764706
+  },
+  {
+   "Measure": "Similarity (30)",
+   "Comparison": "Few-shot vs Summarise-then-name",
+   "n (non-tied)": 17,
+   "p": 0.963226318359375,
+   "p (Holm)": 1.0,
+   "rank-biserial r": -0.0196078431372549
+  },
+  {
+   "Measure": "AI judge",
+   "Comparison": "Zero-shot vs Few-shot",
+   "n (non-tied)": 5,
+   "p": 0.3125,
+   "p (Holm)": 0.5679514182318939,
+   "rank-biserial r": 0.6
+  },
+  {
+   "Measure": "AI judge",
+   "Comparison": "Zero-shot vs Summarise-then-name",
+   "n (non-tied)": 14,
+   "p": 0.28397570911594694,
+   "p (Holm)": 0.5679514182318939,
+   "rank-biserial r": -0.3238095238095238
+  },
+  {
+   "Measure": "AI judge",
+   "Comparison": "Few-shot vs Summarise-then-name",
+   "n (non-tied)": 13,
+   "p": 0.070068359375,
+   "p (Holm)": 0.210205078125,
+   "rank-biserial r": -0.5714285714285714
+  },
+  {
+   "Measure": "AI judge: Claude vs original",
+   "Comparison": "Zero-shot vs Original",
+   "n (non-tied)": 21,
+   "p": 0.014798550101541807,
+   "p (Holm)": 0.029597100203083614,
+   "rank-biserial r": 0.6060606060606061
+  },
+  {
+   "Measure": "AI judge: Claude vs original",
+   "Comparison": "Few-shot vs Original",
+   "n (non-tied)": 21,
+   "p": 0.047235257257922714,
+   "p (Holm)": 0.047235257257922714,
+   "rank-biserial r": 0.4935064935064935
+  },
+  {
+   "Measure": "AI judge: Claude vs original",
+   "Comparison": "Summarise-then-name vs Original",
+   "n (non-tied)": 20,
+   "p": 0.00229202022644914,
+   "p (Holm)": 0.00687606067934742,
+   "rank-biserial r": 0.7761904761904762
+  },
+  {
+   "Measure": "Human",
+   "Comparison": "Zero-shot vs Few-shot",
+   "n (non-tied)": 6,
+   "p": 0.84375,
+   "p (Holm)": 0.84375,
+   "rank-biserial r": -0.14285714285714285
+  },
+  {
+   "Measure": "Human",
+   "Comparison": "Zero-shot vs Summarise-then-name",
+   "n (non-tied)": 11,
+   "p": 0.2060546875,
+   "p (Holm)": 0.6181640625,
+   "rank-biserial r": -0.45454545454545453
+  },
+  {
+   "Measure": "Human",
+   "Comparison": "Few-shot vs Summarise-then-name",
+   "n (non-tied)": 11,
+   "p": 0.4130859375,
+   "p (Holm)": 0.826171875,
+   "rank-biserial r": -0.30303030303030304
+  },
+  {
+   "Measure": "Human: Claude vs original",
+   "Comparison": "Zero-shot vs Original",
+   "n (non-tied)": 16,
+   "p": 0.09279867909722543,
+   "p (Holm)": 0.14708777507600754,
+   "rank-biserial r": 0.47794117647058826
+  },
+  {
+   "Measure": "Human: Claude vs original",
+   "Comparison": "Few-shot vs Original",
+   "n (non-tied)": 15,
+   "p": 0.07354388753800377,
+   "p (Holm)": 0.14708777507600754,
+   "rank-biserial r": 0.525
+  },
+  {
+   "Measure": "Human: Claude vs original",
+   "Comparison": "Summarise-then-name vs Original",
+   "n (non-tied)": 15,
+   "p": 0.0183740588631867,
+   "p (Holm)": 0.055122176589560104,
+   "rank-biserial r": 0.6916666666666667
+  }
+ ],
+ "correlations": [
+  {
+   "Pair": "Human vs similarity",
+   "n": 60,
+   "Spearman rho": -0.2691338250853891,
+   "p": 0.03758203757036599
+  },
+  {
+   "Pair": "Human vs AI judge (shared methods)",
+   "n": 80,
+   "Spearman rho": 0.3505280572778517,
+   "p": 0.0014342916269625677
+  },
+  {
+   "Pair": "AI judge vs similarity",
+   "n": 90,
+   "Spearman rho": 0.4189462108988254,
+   "p": 3.962840692732603e-05
+  }
+ ]
+}
